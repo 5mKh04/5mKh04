@@ -1,5 +1,3 @@
-# YAHOO, I'M KOHA!!!
+# Koha da Nanoda
 
-I'm a Computer Science student at University of Information Technology (UIT) - Vietnam National University, Ho Chi Minh City.
-
-## ✍️ About Me
+I'm a shy university student trying to become a better version of myself in Ho Chi Minh City, Vietnam.
